@@ -24,3 +24,11 @@ Webstorm in local machine
 ## Repository cloned successfully
 
 ![](https://github.com/gouthamgandreddi/Web_ICP1/blob/master/Documentation/repo%20cloned%20succesfully%20.png)
+
+## Verifying the branch
+![](https://github.com/gouthamgandreddi/Web_ICP1/blob/master/Documentation/comparing%20a%20pull%20request.png)
+
+## Merging a Branch
+
+![](https://github.com/gouthamgandreddi/Web_ICP1/blob/master/Documentation/merging%20brach.png)
+
